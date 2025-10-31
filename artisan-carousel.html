@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Carousel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'artisan-gray-50': '#f9fafb',
+                        'artisan-gray-200': '#e5e7eb',
+                        'artisan-gray-900': '#111827',
+                    },
+                    screens: {
+                        'tablet': '768px',
+                        'laptop': '1024px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .embla {
+            overflow: hidden;
+            position: relative;
+        }
+        .embla__viewport {
+            overflow: hidden;
+            width: 100%;
+        }
+        .embla__container {
+            display: flex;
+            transition: transform 0.3s ease-out;
+            will-change: transform;
+        }
+        .embla__slide {
+            flex: 0 0 auto;
+            position: relative;
+            aspect-ratio: 100 / 48;
+        }
+        .thumbnail-preview {
+            aspect-ratio: 100 / 48;
+        }
+    </style>
+</head>
+<body class="bg-white min-h-screen flex items-center justify-center p-4">
+    <section class="w-full mx-auto embla max-w-7xl">
+        <div class="embla__viewport h-fit">
+            <div class="embla__container" id="embla-container">
+                <!-- Slide 1 -->
+                <div class="w-full mb-2 mt-5 mx-2 min-w-[20rem] sm:min-w-[34rem] laptop:min-w-[45rem] tablet:mb-10 laptop:mb-2 embla__slide rounded-3xl overflow-hidden" style="background-color: #002167;">
+                    <div class="relative object-contain w-full h-full">
+                        <img src="Product Manager_transperant.png" alt="Product Manager" class="w-full h-full object-contain">
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="w-full mb-2 mt-5 mx-2 min-w-[20rem] sm:min-w-[34rem] laptop:min-w-[45rem] tablet:mb-10 laptop:mb-2 embla__slide rounded-3xl overflow-hidden" style="background-color: #013293;">
+                    <div class="relative object-contain w-full h-full">
+                        <img src="Ellogy BA.png" alt="Business Analyst" class="w-full h-full object-contain">
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="w-full mb-2 mt-5 mx-2 min-w-[20rem] sm:min-w-[34rem] laptop:min-w-[45rem] tablet:mb-10 laptop:mb-2 embla__slide rounded-3xl overflow-hidden" style="background-color: #0144BF;">
+                    <div class="relative object-contain w-full h-full flex items-center justify-center">
+                        <div class="text-white text-center p-8">
+                            <h2 class="text-4xl font-bold mb-4">Software Architect</h2>
+                            <p class="text-xl">Create detailed system and architectural design specifications (Coming Soon)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="w-full mb-2 mt-5 mx-2 min-w-[20rem] sm:min-w-[34rem] laptop:min-w-[45rem] tablet:mb-10 laptop:mb-2 embla__slide rounded-3xl overflow-hidden" style="background-color: #1A5EEC;">
+                    <div class="relative object-contain w-full h-full flex items-center justify-center">
+                        <div class="text-white text-center p-8">
+                            <h2 class="text-4xl font-bold mb-4">Wireframes UI/UX Designer</h2>
+                            <p class="text-xl">Generate interactive wireframes and prototypes (Coming Soon)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 5 -->
+                <div class="w-full mb-2 mt-5 mx-2 min-w-[20rem] sm:min-w-[34rem] laptop:min-w-[45rem] tablet:mb-10 laptop:mb-2 embla__slide rounded-3xl overflow-hidden" style="background-color: #48B1F7;">
+                    <div class="relative object-contain w-full h-full">
+                        <img src="Ellogy SW Developer2.png" alt="Software Developer" class="w-full h-full object-contain">
+                    </div>
+                </div>
+
+                <!-- Slide 6 -->
+                <div class="w-full mb-2 mt-5 mx-2 min-w-[20rem] sm:min-w-[34rem] laptop:min-w-[45rem] tablet:mb-10 laptop:mb-2 embla__slide rounded-3xl overflow-hidden" style="background-color: #2B5099;">
+                    <div class="relative object-contain w-full h-full">
+                        <img src="Ellogy QA.png" alt="QA Manager" class="w-full h-full object-contain">
+                    </div>
+                </div>
+
+                <!-- Slide 7 -->
+                <div class="w-full mb-2 mt-5 mx-2 min-w-[20rem] sm:min-w-[34rem] laptop:min-w-[45rem] tablet:mb-10 laptop:mb-2 embla__slide rounded-3xl overflow-hidden" style="background-color: #396BCC;">
+                    <div class="relative object-contain w-full h-full flex items-center justify-center">
+                        <div class="text-white text-center p-8">
+                            <h2 class="text-4xl font-bold mb-4">Change Manager</h2>
+                            <p class="text-xl">Manage organizational change processes, create change requests and impact assessments (Coming Soon)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 8 -->
+                <div class="w-full mb-2 mt-5 mx-2 min-w-[20rem] sm:min-w-[34rem] laptop:min-w-[45rem] tablet:mb-10 laptop:mb-2 embla__slide rounded-3xl overflow-hidden" style="background-color: #4786FF;">
+                    <div class="relative object-contain w-full h-full flex items-center justify-center">
+                        <div class="text-white text-center p-8">
+                            <h2 class="text-4xl font-bold mb-4">Code Tester</h2>
+                            <p class="text-xl">Execute comprehensive code testing, create test cases and validate software quality (Coming Soon)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 9 -->
+                <div class="w-full mb-2 mt-5 mx-2 min-w-[20rem] sm:min-w-[34rem] laptop:min-w-[45rem] tablet:mb-10 laptop:mb-2 embla__slide rounded-3xl overflow-hidden" style="background-color: #6C9EFF;">
+                    <div class="relative object-contain w-full h-full flex items-center justify-center">
+                        <div class="text-white text-center p-8">
+                            <h2 class="text-4xl font-bold mb-4">Technical Writer</h2>
+                            <p class="text-xl">Create user manuals, operational guides and comprehensive technical documentation (Coming Soon)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Thumbnail Previews -->
+        <div class="flex justify-center gap-4 mt-8 px-4 flex-wrap">
+            <div class="flex flex-col items-center gap-2">
+                <div class="thumbnail-preview cursor-pointer rounded-xl overflow-hidden border-4 transition-all duration-300 hover:scale-105 w-24 tablet:w-28 laptop:w-32" data-index="0" style="background-color: #002167;">
+                    <img src="Product Manager_transperant.png" alt="PM" class="w-full h-full object-cover">
+                </div>
+                <span class="text-xs tablet:text-sm text-artisan-gray-900 font-medium">Product Manager</span>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <div class="thumbnail-preview cursor-pointer rounded-xl overflow-hidden border-4 border-transparent transition-all duration-300 hover:scale-105 w-24 tablet:w-28 laptop:w-32" data-index="1" style="background-color: #013293;">
+                    <img src="Ellogy BA.png" alt="BA" class="w-full h-full object-cover">
+                </div>
+                <span class="text-xs tablet:text-sm text-artisan-gray-900 font-medium">Business Analyst</span>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <div class="thumbnail-preview cursor-pointer rounded-xl overflow-hidden border-4 border-transparent transition-all duration-300 hover:scale-105 w-24 tablet:w-28 laptop:w-32" data-index="2" style="background-color: #0144BF;">
+                    <div class="w-full h-full flex items-center justify-center">
+                        <span class="text-white font-semibold text-xs tablet:text-sm">Architect</span>
+                    </div>
+                </div>
+                <span class="text-xs tablet:text-sm text-artisan-gray-900 font-medium"></span>
+            </div>Software Architect
+            <div class="flex flex-col items-center gap-2">
+                <div class="thumbnail-preview cursor-pointer rounded-xl overflow-hidden border-4 border-transparent transition-all duration-300 hover:scale-105 w-24 tablet:w-28 laptop:w-32" data-index="3" style="background-color: #1A5EEC;">
+                    <div class="w-full h-full flex items-center justify-center">
+                        <span class="text-white font-semibold text-xs tablet:text-sm">UI/UX</span>
+                    </div>
+                </div>
+                <span class="text-xs tablet:text-sm text-artisan-gray-900 font-medium">UI/UX Designer</span>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <div class="thumbnail-preview cursor-pointer rounded-xl overflow-hidden border-4 border-transparent transition-all duration-300 hover:scale-105 w-24 tablet:w-28 laptop:w-32" data-index="4" style="background-color: #48B1F7;">
+                    <img src="Ellogy SW Developer2.png" alt="Developer" class="w-full h-full object-cover">
+                </div>
+                <span class="text-xs tablet:text-sm text-artisan-gray-900 font-medium">Software Developer</span>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <div class="thumbnail-preview cursor-pointer rounded-xl overflow-hidden border-4 border-transparent transition-all duration-300 hover:scale-105 w-24 tablet:w-28 laptop:w-32" data-index="5" style="background-color: #2B5099;">
+                    <img src="Ellogy QA.png" alt="QA" class="w-full h-full object-cover">
+                </div>
+                <span class="text-xs tablet:text-sm text-artisan-gray-900 font-medium">QA Manager</span>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <div class="thumbnail-preview cursor-pointer rounded-xl overflow-hidden border-4 border-transparent transition-all duration-300 hover:scale-105 w-24 tablet:w-28 laptop:w-32" data-index="6" style="background-color: #396BCC;">
+                    <div class="w-full h-full flex items-center justify-center">
+                        <span class="text-white font-semibold text-xs tablet:text-sm">Change</span>
+                    </div>
+                </div>
+                <span class="text-xs tablet:text-sm text-artisan-gray-900 font-medium">Change Manager</span>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <div class="thumbnail-preview cursor-pointer rounded-xl overflow-hidden border-4 border-transparent transition-all duration-300 hover:scale-105 w-24 tablet:w-28 laptop:w-32" data-index="7" style="background-color: #4786FF;">
+                    <div class="w-full h-full flex items-center justify-center">
+                        <span class="text-white font-semibold text-xs tablet:text-sm">Tester</span>
+                    </div>
+                </div>
+                <span class="text-xs tablet:text-sm text-artisan-gray-900 font-medium">Code Tester</span>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+                <div class="thumbnail-preview cursor-pointer rounded-xl overflow-hidden border-4 border-transparent transition-all duration-300 hover:scale-105 w-24 tablet:w-28 laptop:w-32" data-index="8" style="background-color: #6C9EFF;">
+                    <div class="w-full h-full flex items-center justify-center">
+                        <span class="text-white font-semibold text-xs tablet:text-sm">Writer</span>
+                    </div>
+                </div>
+                <span class="text-xs tablet:text-sm text-artisan-gray-900 font-medium">Technical Writer</span>
+            </div>
+        </div>
+
+        <!-- Navigation Controls -->
+        <div class="flex justify-between gap-4 p-2 mt-8 ml-auto rounded-full text-artisan-gray-900 h-fit w-fit bg-artisan-gray-50">
+            <button
+                type="button"
+                aria-label="previous-slide"
+                id="prevBtn"
+                class="rounded-full p-2.5 flex justify-center items-center enabled:hover:bg-artisan-gray-200 disabled:opacity-50 transition-colors">
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" class="w-4 h-4" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"></path>
+                </svg>
+            </button>
+            <button
+                type="button"
+                aria-label="next-slide"
+                id="nextBtn"
+                class="rounded-full p-2.5 flex justify-center items-center enabled:hover:bg-artisan-gray-200 disabled:opacity-50 transition-colors">
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" class="w-4 h-4" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"></path>
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <script>
+        // Simple carousel implementation
+        const container = document.getElementById('embla-container');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const slides = container.querySelectorAll('.embla__slide');
+        const thumbnails = document.querySelectorAll('.thumbnail-preview');
+
+        let currentIndex = 0;
+        const totalSlides = slides.length;
+        let autoplayInterval;
+        const AUTOPLAY_DELAY = 3000; // 3 seconds
+
+        function getSlideWidth() {
+            return slides[0].offsetWidth + 16; // 16px for mx-2 margin
+        }
+
+        function updateThumbnails() {
+            thumbnails.forEach((thumb, index) => {
+                if (index === currentIndex) {
+                    thumb.classList.remove('border-transparent');
+                    thumb.classList.add('border-artisan-gray-900');
+                } else {
+                    thumb.classList.add('border-transparent');
+                    thumb.classList.remove('border-artisan-gray-900');
+                }
+            });
+        }
+
+        function updateCarousel() {
+            const slideWidth = getSlideWidth();
+            const translateX = -currentIndex * slideWidth;
+            container.style.transform = `translate3d(${translateX}px, 0px, 0px)`;
+
+            // Update button states
+            prevBtn.disabled = currentIndex === 0;
+            nextBtn.disabled = currentIndex === totalSlides - 1;
+
+            // Update thumbnail indicators
+            updateThumbnails();
+        }
+
+        function nextSlide() {
+            if (currentIndex < totalSlides - 1) {
+                currentIndex++;
+            } else {
+                // Loop back to first slide
+                currentIndex = 0;
+            }
+            updateCarousel();
+        }
+
+        function prevSlide() {
+            if (currentIndex > 0) {
+                currentIndex--;
+            } else {
+                // Loop to last slide
+                currentIndex = totalSlides - 1;
+            }
+            updateCarousel();
+        }
+
+        function startAutoplay() {
+            stopAutoplay(); // Clear any existing interval
+            autoplayInterval = setInterval(nextSlide, AUTOPLAY_DELAY);
+        }
+
+        function stopAutoplay() {
+            if (autoplayInterval) {
+                clearInterval(autoplayInterval);
+            }
+        }
+
+        function resetAutoplay() {
+            stopAutoplay();
+            startAutoplay();
+        }
+
+        prevBtn.addEventListener('click', () => {
+            prevSlide();
+            resetAutoplay(); // Reset timer when manually navigating
+        });
+
+        nextBtn.addEventListener('click', () => {
+            nextSlide();
+            resetAutoplay(); // Reset timer when manually navigating
+        });
+
+        // Handle window resize
+        let resizeTimer;
+        window.addEventListener('resize', () => {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(() => {
+                updateCarousel();
+            }, 250);
+        });
+
+        // Initialize
+        updateCarousel();
+        startAutoplay(); // Start automatic rotation
+
+        // Optional: Add touch/swipe support
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        container.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+
+        container.addEventListener('touchend', (e) => {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipe();
+        });
+
+        function handleSwipe() {
+            if (touchEndX < touchStartX - 50) {
+                // Swipe left
+                nextSlide();
+                resetAutoplay();
+            }
+            if (touchEndX > touchStartX + 50) {
+                // Swipe right
+                prevSlide();
+                resetAutoplay();
+            }
+        }
+
+        // Pause autoplay on hover, resume on mouse leave
+        container.addEventListener('mouseenter', stopAutoplay);
+        container.addEventListener('mouseleave', startAutoplay);
+
+        // Thumbnail click handlers
+        thumbnails.forEach((thumb) => {
+            thumb.addEventListener('click', () => {
+                const index = parseInt(thumb.getAttribute('data-index'));
+                currentIndex = index;
+                updateCarousel();
+                resetAutoplay();
+            });
+        });
+    </script>
+</body>
+</html>
